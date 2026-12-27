@@ -78,3 +78,5 @@ tests/               整合測試：python -m pytest -q
 - 其他主機：單一程序即可（房間狀態在記憶體）：`SOCKETIO_ASYNC_MODE=threading python run.py`，前面用 Nginx 反向代理並開 WebSocket（`proxy_set_header Upgrade $http_upgrade; proxy_set_header Connection "upgrade";`）
 - 要多程序擴充時，需要把房間狀態改放 Redis 並設定 Socket.IO message_queue
 - 資料庫可換 PostgreSQL：`.env` 設 `DATABASE_URL`
+
+ONRENDER: http://go.chriszhang.net/EB
